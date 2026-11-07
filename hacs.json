@@ -2,5 +2,6 @@
   "name": "Badge navigator",
   "filename": "badge-navigator.js",
   "render_readme": true,
-  "hide_default_branch": true
+  "hide_default_branch": true,
+  "homeassistant": "2024.8.0"
 }

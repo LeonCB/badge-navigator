@@ -1,6 +1,7 @@
 # Badge navigator
 
 ![versie](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Frepos%2FLeonCB%2Fbadge-navigator%2Freleases%2Flatest&query=%24.tag_name&label=versie&color=blue)
+![Home Assistant](https://img.shields.io/badge/Home%20Assistant-2024.8%2B-41BDF5?logo=homeassistant&logoColor=white)
 
 A custom [Home Assistant](https://www.home-assistant.io/) badge that packs a whole row of
 navigation shortcuts into **one badge**, instead of one `shortcut` badge per destination.
@@ -43,6 +44,14 @@ badges:
         text: Keuken
       # ...
 ```
+
+## Requirements
+
+- **Home Assistant 2024.8 or newer.** That release introduced the redesigned badges and
+  support for custom badges; on older versions `custom:badge-navigator` will not load.
+- Installing via the **Marketplace** requires **Home Assistant 2026.11 or newer**. On
+  2024.8 – 2026.10 you can install via HACS (same custom-repository steps) or manually.
+- A current browser (uses CSS `color-mix()`, supported in all major browsers since 2023).
 
 ## Installation
 
