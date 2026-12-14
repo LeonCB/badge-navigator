@@ -4,6 +4,24 @@ Versioning scheme: `yyyy.m.n` — year, month, and a counter within that month. 
 version is taken from the GitHub release tag: publishing a release makes the workflow
 write the tag into `badge-navigator.js` and attach that file to the release.
 
+## 2026.12.1
+
+- Listed in the HACS/Marketplace default catalog: README install instructions now use
+  the normal search-and-install flow instead of adding a custom repository.
+- README: added the HACS default badge.
+
+## 2026.11.1
+
+- Updated the minimal Home Assistant version (`hacs.json` and README; now 2024.8).
+
+## 2026.10.2
+
+- Changes due to the Marketplace: README and installation instructions updated.
+
+## 2026.10.1
+
+- Added images (screenshots) to the README.
+
 ## 2026.9.1
 
 - Automatic versioning via GitHub releases; validate workflow (HACS + syntax check).

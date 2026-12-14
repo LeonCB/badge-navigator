@@ -2,6 +2,7 @@
 
 ![versie](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Frepos%2FLeonCB%2Fbadge-navigator%2Freleases%2Flatest&query=%24.tag_name&label=versie&color=blue)
 ![Home Assistant](https://img.shields.io/badge/Home%20Assistant-2024.8%2B-41BDF5?logo=homeassistant&logoColor=white)
+[![HACS](https://img.shields.io/badge/HACS-Default-orange.svg)](https://hacs.xyz)
 
 A custom [Home Assistant](https://www.home-assistant.io/) badge that packs a whole row of
 navigation shortcuts into **one badge**, instead of one `shortcut` badge per destination.
@@ -50,24 +51,19 @@ badges:
 - **Home Assistant 2024.8 or newer.** That release introduced the redesigned badges and
   support for custom badges; on older versions `custom:badge-navigator` will not load.
 - Installing via the **Marketplace** requires **Home Assistant 2026.11 or newer**. On
-  2024.8 – 2026.10 you can install via HACS (same custom-repository steps) or manually.
+  2024.8 – 2026.10 you can install via HACS (it is in the default catalog there too) or
+  manually.
 - A current browser (uses CSS `color-mix()`, supported in all major browsers since 2023).
 
 ## Installation
 
-Badge navigator is not in the default catalog, so it is added as a **custom repository**.
-
-### Marketplace (previously HACS, recommended)
+### Marketplace (HACS)
 
 [![Open your Home Assistant instance and open a repository in the Marketplace.](https://my.home-assistant.io/badges/marketplace_repository.svg)](https://my.home-assistant.io/redirect/marketplace_repository/?owner=LeonCB&repository=badge-navigator&category=plugin)
 
-1. Click the button above to open the repository in **Settings → Marketplace**.
-   Adding a custom repository requires a GitHub connection in the Marketplace.
-2. Install **Badge navigator**, then reload your browser.
-3. The Marketplace registers the dashboard resource for you automatically.
-
-Already installed via HACS? It moved to the Marketplace by itself with the Home Assistant
-update — no need to reinstall.
+1. Click the button above, or search for **Badge navigator** in **Settings → Marketplace**.
+2. Install **Badge navigator**
+3. Press reload.
 
 ### Manual
 
